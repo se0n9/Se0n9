@@ -2,7 +2,7 @@
 Student
 
 ### Research Interests:
-Cybersecurity, Homomorphic encryption, High-performance computing
+HPC/Parallel computing, Embedded/hardware security. 
 
 ### Key Activities:
 - [Currently] Intern at Max Planck Computing and Data Facility (MPCDF)
